@@ -1,0 +1,52 @@
+{
+  "manifest_version": 1,
+  "brief_id": "3f6a1c92-7d54-4b18-9e0a-2c5b8d41f7a3",
+  "generated_at": "2026-07-31T03:00:00.000Z",
+  "upgraded_at": "2026-07-31T04:15:00.000Z",
+  "hdri": { "preset": "none", "url": null, "intensity": 0.4 },
+  "assets": [
+    {
+      "key": "device_array",
+      "kind": "model",
+      "status": "ready",
+      "source": "higgsfield",
+      "url": "/models/device_array.glb",
+      "poster": "/posters/device_array.webp",
+      "placement": "hero",
+      "alt": "A large flat-screen television with a near-bezel-less dark glass panel on a slim pedestal stand",
+      "primitive": { "shape": "box", "args": [1.62, 0.94, 0.06] },
+      "transform": { "position": [0, 0, 0], "rotation": [0, 0.28, 0], "scale": 1.95, "autofit": true },
+      "material_hint": "metal",
+      "animation": { "mode": "pointer_parallax", "speed": 1 },
+      "budget": { "bytes": 910336, "triangles": 28838 }
+    },
+    {
+      "key": "content_tile",
+      "kind": "model",
+      "status": "ready",
+      "source": "higgsfield",
+      "url": "/models/content_tile.glb",
+      "poster": "/posters/content_tile.webp",
+      "placement": "showcase",
+      "alt": "Three glossy poster cards fanned into a leaning stack, edge-lit in indigo, amber and teal",
+      "primitive": { "shape": "box", "args": [0.72, 1.06, 0.04] },
+      "transform": { "position": [0, 0, 0], "rotation": [0, -0.38, 0.05], "scale": 1.75, "autofit": true },
+      "material_hint": "emissive",
+      "animation": { "mode": "float", "speed": 0.85 },
+      "budget": { "bytes": 1232896, "triangles": 27893 }
+    },
+    {
+      "key": "hero_film",
+      "kind": "video",
+      "status": "ready",
+      "source": "higgsfield",
+      "url": "/film/reelroom-film.mp4",
+      "poster": "/film/reelroom-film.webp",
+      "placement": "background",
+      "alt": "A dark living room at night lit only by a large screen, the camera moving slowly toward it and away again",
+      "transform": { "autofit": false },
+      "animation": { "mode": "scroll_scrub", "speed": 1 },
+      "budget": { "bytes": 0, "triangles": 0 }
+    }
+  ]
+}
