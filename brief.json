@@ -287,11 +287,11 @@
           ]
         },
         {
-          "slug": "the-understudy",
-          "name": "The Understudy",
+          "slug": "obsession",
+          "name": "Obsession",
           "kind": "film",
           "collection": "originals",
-          "genres": ["Drama"],
+          "genres": ["Horror"],
           "year": 2026,
           "maturity": "12+",
           "runtime_minutes": 118,
